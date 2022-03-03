@@ -13,9 +13,9 @@
 ......
 
 # Команда проекта:
-## [Sergey -](https://github.com/zinousec/2sem_Project/wiki/Sergey)
-## [Matvey -](https://github.com/zinousec/2sem_Project/wiki/Matvey)
-## [Tawfik -](https://github.com/zinousec/2sem_Project/wiki/Tawfik)
+## [Sergey -](https://github.com/zinousec/2sem_Project/wiki/Sergey) роль
+## [Matvey -](https://github.com/zinousec/2sem_Project/wiki/Matvey) роль
+## [Tawfik -](https://github.com/zinousec/2sem_Project/wiki/Tawfik) роль
 
 # Правила работы с репозиторием
 .....
