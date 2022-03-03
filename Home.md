@@ -13,9 +13,9 @@
 ......
 
 # Команда проекта:
--
-Matvey -
-Tawfik -
+[Sergey -](https://github.com/zinousec/2sem_Project/wiki/Sergey)
+[Matvey](https://github.com/zinousec/2sem_Project/wiki/Matvey)
+[Tawfik](https://github.com/zinousec/2sem_Project/wiki/Tawfik)
 
 # Правила работы с репозиторием
 .....
