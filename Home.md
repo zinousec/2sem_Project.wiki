@@ -29,5 +29,6 @@
 # [UseCase](https://github.com/zinousec/2sem_Project/wiki/UseCase)
 
 # Диаграмма классов
+![KloWEWOcpYI](https://user-images.githubusercontent.com/90750905/160995164-76dcd96c-4223-405a-be50-20899f062992.jpg)
 
 # Документация   
